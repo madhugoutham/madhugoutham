@@ -134,34 +134,34 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #00ADD8; 
-  width: 48.635%;
+  width: 48.686%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 28.285%;
+  width: 28.257%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 14.900%;
+  width: 14.885%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 2.978%;
+  width: 2.975%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 2.308%;
+  width: 2.305%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 0.893%;
+  width: 0.892%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
   width: 0.382%;
 " class="progress-item"></span><span style="
   background-color: #00ADD8; 
-  width: 0.370%;
+  width: 0.369%;
 " class="progress-item"></span><span style="
   background-color: #a52a22; 
   width: 0.288%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
-  width: 0.236%;
+  width: 0.235%;
 " class="progress-item"></span><span style="
   background-color: #c6538c; 
   width: 0.211%;
@@ -170,7 +170,7 @@ div.ellipsis {
   width: 0.192%;
 " class="progress-item"></span><span style="
   background-color: #000080; 
-  width: 0.090%;
+  width: 0.089%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
   width: 0.077%;
@@ -215,7 +215,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Go</span>
-  <span class="percent">48.64%</span>
+  <span class="percent">48.69%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -231,7 +231,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">28.29%</span>
+  <span class="percent">28.26%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -247,7 +247,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">14.90%</span>
+  <span class="percent">14.88%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
