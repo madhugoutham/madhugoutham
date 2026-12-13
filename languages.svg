@@ -134,22 +134,22 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #00ADD8; 
-  width: 49.699%;
+  width: 49.724%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 27.950%;
+  width: 27.937%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 14.439%;
+  width: 14.432%;
 " class="progress-item"></span><span style="
   background-color: #DA5B0B; 
-  width: 2.806%;
+  width: 2.805%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 2.337%;
+  width: 2.336%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 0.842%;
+  width: 0.841%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
   width: 0.363%;
@@ -158,13 +158,13 @@ div.ellipsis {
   width: 0.358%;
 " class="progress-item"></span><span style="
   background-color: #a52a22; 
-  width: 0.274%;
+  width: 0.273%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
-  width: 0.225%;
+  width: 0.224%;
 " class="progress-item"></span><span style="
   background-color: #c6538c; 
-  width: 0.199%;
+  width: 0.198%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
   width: 0.181%;
@@ -218,7 +218,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Go</span>
-  <span class="percent">49.70%</span>
+  <span class="percent">49.72%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -234,7 +234,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">27.95%</span>
+  <span class="percent">27.94%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -250,7 +250,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Rust</span>
-  <span class="percent">14.44%</span>
+  <span class="percent">14.43%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
